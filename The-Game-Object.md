@@ -8,6 +8,7 @@ To start the game there are two main methods at work:
 This method is used to place all the different upgrades, event listeners and
 other elements on the page and on the game element itself. It can recieve
 several arguments:
+
 1. ```skipIntro``` (true/false): Skips the add your party's initial and name
    part from the start of the game and enters a default value.
 2. ```startingPoints``` (number): Adds the current number of points the user
@@ -28,7 +29,7 @@ game.start();
 
 #### Additional Methods
 Some other usefull methods the game has include:
-##### getGenById ()
+##### getGenById (generatorId)
 Receives a string with the id of a given generator and returns the generator
 object.<br>
 For example:
@@ -37,5 +38,5 @@ var voterGen = game.getGenById("Voter");
 voterGen.reveal(); // Shows the generator on the screen
 ```
 
-##### getUpgById ()
+##### getUpgById (upgradeId)
 Like getGenById but returns an upgrade object instead.
