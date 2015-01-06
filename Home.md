@@ -11,8 +11,8 @@ the game but how to create it. For this, let me explain what the main game
 elements are:
 
 ### [[The Game Object]]
-
 ### [[VotesCounter]]
-
 ### [[Generator]]
+### [[Upgrade]]
+
 
