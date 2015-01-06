@@ -1,5 +1,3 @@
-Voting Game
-===========
 This is an awesome new Cookie Clicker type game created by Finn108 and
 nice-shot. Your objective is to **win the Election!**<br>
 Which election? ALL OF THEM!<br>
