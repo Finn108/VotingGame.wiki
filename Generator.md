@@ -24,8 +24,8 @@ See if the generator can be bought and change the display class accordingly. Thi
 Changes the current generator's votes per second. If the given value is a number it sets the VPS as that number. If the newVPS is a string, it tries to evaluate it as if creates an expression with the current votes:
 
 ```js
-myGen.updateVotesPerSecond(3) // Every second this generator will yield 3 votes for each time the generator was bought
-myGen.updateVotesPerSecond("-1") // Now it will yield only 2 votes per second for each buy
+myGen.updateVotesPerSecond(3) // will yield 3 votes every second for each purchase
+myGen.updateVotesPerSecond("-1") // Now it will yield only 2 votes per second
 ```
 
 #### getLevel ()
