@@ -1,4 +1,3 @@
-### The Game Object
 This is the big one. This object is in charge of setting up and starting the
 game. It is also connected to all the other game elements around.
 
