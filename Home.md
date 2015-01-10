@@ -52,3 +52,28 @@ var genBuyEvents = {
   }
 }
 ```
+
+## Levels
+
+The game supports a basic level system. Currently the difference between each level is just its title as seen in the middle of the screen but we will add more level specific content in the future.
+
+The level details are written in the *levels_details.js* file. It creates a global varriable: ```levelsDetails``` that the Game object uses to change the level. The level details are in the following format:
+```js
+{
+  title: "ראשות וועד הבית",
+  targetDesc: "170 דיירים בבניין שלך"
+}
+```
+Where ``title`` is the name of the level (will be preceded by "במרוץ ל"), and ``targetDesc`` is the text that will appear below the title and will indicate how much votes do you need to complete the current level.
+
+Additionally, to actually change the level we use the ``voteEvents`` list. We need to add the ``game.goUpLevel()`` method for the specific vote number we're looking for. So it ends up looking like this:
+```js
+var voteEvents = [
+  {
+    vote: 170,
+    func: function (game) {
+      game.goUpLevel();
+    }
+  }
+]
+```
