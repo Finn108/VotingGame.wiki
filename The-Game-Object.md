@@ -40,3 +40,6 @@ voterGen.reveal(); // Shows the generator on the screen
 
 ##### getUpgById (upgradeId)
 Like getGenById but returns an upgrade object instead.
+
+##### goUpLevel()
+Changes the current level to the next one. This method should be called from a voting event that reaches the current level.
